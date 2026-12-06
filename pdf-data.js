@@ -21,6 +21,15 @@
 
 const PDF_DATA = [
   {
+    title: "「耳鼻咽喉科教育・育成功労賞2025」を受賞して",
+    category: "表彰・受賞",
+    pdfUrl: "pdfs/ent-education-award-2025-misawa.pdf",
+    thumbnail: "",
+    publishDate: "2026-12",
+    author: "三澤 清 教授",
+    description: "受賞を機に、浜松医科大学耳鼻咽喉科・頭頸部外科学講座の学生教育と専攻医勧誘の取り組みを紹介しています。"
+  },
+  {
     title: "大学病院紹介・診療実績：浜松医科大学",
     category: "医局紹介",
     pdfUrl: "pdfs/2025_hamamatsu-university.pdf",
